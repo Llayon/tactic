@@ -1,0 +1,875 @@
+
+{
+  "app": {
+    "title": "FIVE PARSECS",
+    "newCrew": "New Crew",
+    "newGame": "New Game",
+    "inspiredBy": "Inspired by the tabletop game \"Five Parsecs From Home\". This is a fan-made digital companion.",
+    "language": "Language"
+  },
+  "buttons": {
+    "move": "Move",
+    "startCampaign": "Start Campaign",
+    "addCharacter": "Add Character",
+    "generateCrew": "Generate Crew (4)",
+    "manageLoadout": "Manage Loadout",
+    "done": "Done",
+    "equip": "Equip",
+    "equipped": "Equipped",
+    "cancel": "Cancel",
+    "startBattle": "Find a Job (Solo Battle)",
+    "playWithFriend": "Play with a Friend",
+    "trade": "Trade on the Market",
+    "advanceTurn": "Advance Campaign Turn",
+    "returnToCampaign": "Return to Campaign",
+    "rollInitiative": "Roll Initiative",
+    "startRound": "Start Round",
+    "seizeInitiative": "Seize Initiative ({storyPoints} SP)",
+    "endTurn": "End Turn",
+    "flee": "Flee",
+    "followUpMove": "Move",
+    "followUpSkip": "Skip",
+    "snapShot": "Snap Shot",
+    "aimedShot": "Aimed Shot",
+    "brawl": "Brawl",
+    "dash": "Dash",
+    "close": "Close",
+    "copy": "Copy",
+    "interact": "Interact",
+    "accessConsole": "Access Console",
+    "pickupItem": "Pick up Item",
+    "placePackage": "Place Package",
+    "scanArea": "Scan Area",
+    "search": "Search Location",
+    "acceptJob": "Accept Job",
+    "generateShip": "Generate Ship",
+    "confrontRival": "Confront Rival",
+    "startPatronJob": "Start Patron Job",
+    "findOpportunity": "Find Opportunity",
+    "finalizeAssignments": "Finalize Assignments"
+  },
+  "crewCreator": {
+    "title": "Assemble Your Crew",
+    "subtitle": "Create a crew of 4 to 6 members to explore the galaxy.",
+    "crewNameLabel": "Crew Name",
+    "campaignBonusesTitle": "Campaign Bonuses",
+    "startingCredits": "Starting Credits",
+    "storyPoints": "Story Points",
+    "patrons": "Patrons",
+    "questRumors": "Quest Rumors",
+    "readyMessage": "Ready for Adventure!",
+    "readySubtitle": "Your crew is assembled and their stories have begun. Time to find some work.",
+    "loadoutModalTitle": "Manage Loadout",
+    "loadoutModalSubtitle": "Select up to 3 weapons, 3 consumables, 1 armor, and 1 screen for {name}.",
+    "weaponsTab": "Weapons",
+    "protectiveTab": "Protective",
+    "consumablesTab": "Consumables",
+    "shipSectionTitle": "Your Starting Vessel",
+    "shipSectionSubtitle": "Every crew needs a ride. Roll the dice and see what you get.",
+    "hull": "Hull",
+    "debt": "Debt",
+    "traits": "Traits",
+    "noTraits": "None"
+  },
+  "dashboard": {
+    "rosterTitle": "Crew Roster",
+    "actionsTitle": "Campaign Actions",
+    "otherActions": "Other Actions",
+    "campaignTurn": "Campaign Turn",
+    "crewSize": "Crew Size",
+    "crewAssignments": {
+      "title": "Crew Assignments",
+      "unassigned": "Idle Members",
+      "selectTask": "Select a task...",
+      "unavailable": "Unavailable Members",
+      "disgruntled": "Disgruntled",
+      "recovering": "Recovering",
+      "tasksFinalized": "Tasks for this turn have been resolved."
+    },
+    "jobBoard": {
+      "title": "Job Board",
+      "reward": "Reward",
+      "noOffers": "No job offers available. Advance the turn to refresh.",
+      "patron": "Patron",
+      "dangerPay": "Danger Pay",
+      "timeFrame": "Time Frame",
+      "benefit": "Benefit",
+      "hazard": "Hazard",
+      "condition": "Condition"
+    },
+    "activeMission": {
+        "title": "Active Mission",
+        "deadline": "Deadline: End of turn {turn}"
+    },
+    "shipHull": "Ship Hull",
+    "debt": "Debt"
+  },
+  "tasks": {
+    "idle": "Idle",
+    "search_rumors": "Search for Rumors",
+    "trade": "Trade",
+    "train": "Train",
+    "heal": "Heal",
+    "find_patron": "Find a Patron",
+    "recruit": "Recruit",
+    "explore": "Explore",
+    "track_rival": "Track a Rival",
+    "repair": "Repair Kit",
+    "decoy_rival": "Create a Decoy"
+  },
+  "upkeep": {
+    "title": "Upkeep Phase",
+    "description": "It's time to pay the crew, manage your ship, and tend to the wounded before the next turn begins.",
+    "cost": "Upkeep Cost: {cost} Credits",
+    "insufficientFunds": "Warning: You have insufficient funds!",
+    "button": "Pay Upkeep & Continue",
+    "crewManagementTitle": "Crew Management",
+    "activeCrew": "Active Crew: {count}",
+    "sellGearPrompt": "Sell gear to help cover costs.",
+    "sell": "Sell",
+    "dismiss": "Dismiss",
+    "dismissModalTitle": "Dismiss {name}?",
+    "dismissModalPrompt": "They will leave with their gear. You may keep one item.",
+    "dismissModalNoItems": "This crew member has no items to keep.",
+    "confirmDismiss": "Confirm Dismissal",
+    "shipMaintenanceTitle": "Ship Maintenance",
+    "debtPayment": "Debt Payment",
+    "pay": "Pay",
+    "hullRepairs": "Hull Repairs",
+    "freeRepair": "1 HP repaired for free.",
+    "repairCost": "1 Credit per HP",
+    "repair": "Repair",
+    "medicalBayTitle": "Medical Bay",
+    "noInjured": "No one is in the med bay.",
+    "remaining": "{turns} turns remaining",
+    "expressTreatment": "Express Treatment (-1 Turn)",
+    "costFourCreds": "(4 Credits)",
+    "finalizeButton": "Finalize Upkeep & Proceed"
+  },
+  "characterCard": {
+    "stats": "Stats",
+    "weapons": "Weapons",
+    "equipment": "Equipment",
+    "unarmed": "Unarmed",
+    "none": "None",
+    "react": "React",
+    "speed": "Speed",
+    "combat": "Combat",
+    "tough": "Tough",
+    "savvy": "Savvy",
+    "luck": "Luck"
+  },
+  "battle": {
+    "round": "Round",
+    "phase": {
+      "reaction_roll": "Initiative",
+      "quick_actions": "Quick Actions",
+      "enemy_actions": "Enemy Phase",
+      "enemy_turn": "Enemy Turn",
+      "opponent_turn": "Opponent's Turn",
+      "your_turn": "Your Turn",
+      "slow_actions": "Slow Actions",
+      "end_round": "Ending Round",
+      "battle_over": "Battle Over"
+    },
+    "battleLog": "Battle Log",
+    "victory": "VICTORY",
+    "defeat": "DEFEAT",
+    "victoryMessage": "The mission is a success.",
+    "defeatMessage": "The crew lives to fight another day.",
+    "infoPanel": {
+      "statsTab": "Stats",
+      "loadoutTab": "Loadout",
+      "effectsTab": "Effects",
+      "waiting": "Waiting for next turn...",
+      "casualty": "Status: CASUALTY",
+      "close": "Close",
+      "status": {
+        "stunned": "(Stunned: {tokens})",
+        "dazed": "(Dazed)",
+        "panicked": "(Panicked)",
+        "engaged": "(Engaged)"
+      },
+      "noEffects": "No active effects.",
+      "actionsTitle": "Actions ({actionsLeft} left)",
+      "endTurn": "End Turn",
+      "panickedTitle": "Panicked!",
+      "panickedDesc": "You must flee from the source of your fear.",
+      "panickedInstruction": "Select a destination to flee to.",
+      "brawlWonTitle": "Brawl Won!",
+      "brawlWonDesc": "You may Follow Up with a 2-space move.",
+      "selectWeaponTitle": "Select Weapon ({shotType} Shot)",
+      "selectCharacterToActivate": "Select one of your characters to activate.",
+      "shotTypeAimed": "Aimed",
+      "shotTypeSnap": "Snap",
+      "selectTargetInstruction": "Select a target on the grid.",
+      "chooseBrawlWeaponTitle": "Choose Brawl Weapon",
+      "unarmedBonus": "Unarmed (+0 bonus)",
+      "meleeBonus": "(+{bonus} bonus)",
+      "brawlInstruction": "Select an adjacent enemy to brawl.",
+      "consumablesTitle": "Consumables ({costType})",
+      "costTypeFree": "Free Action",
+      "costTypeAction": "Costs Action",
+      "enemyTurnBanner": "ENEMY TURN",
+      "instructionMove": "Select a destination on the grid.",
+      "instructionDash": "Select a destination for your dash.",
+      "instructionShoot": "Select a target on the grid.",
+      "instructionBrawl": "Select an adjacent enemy to brawl.",
+      "instructionFollowUp": "Select a destination within 2 spaces."
+    },
+    "reactionPhase": {
+      "title": "Reaction Phase",
+      "success": "Success",
+      "fail": "Fail",
+      "waitingFor": {
+        "firstPlayer": "Waiting for First Player to roll...",
+        "secondPlayer": "Waiting for Second Player to roll..."
+      }
+    },
+    "multiplayerLobby": {
+      "title": "Multiplayer Lobby",
+      "inviteMessage": "Share this link with your friend to invite them:",
+      "waitingForOpponent": "Waiting for opponent to connect...",
+      "connectingToHost": "Connecting to host...",
+      "connectionStatusConnected": "Connected",
+      "connectionStatusDisconnected": "Disconnected",
+      "connectionLost": "Connection lost.",
+      "connectionErrorTitle": "Connection Error",
+      "returnToMenu": "Return to Main Menu",
+      "yourCrew": "Your Crew",
+      "hostCrew": "Host's Crew",
+      "opponentCrew": "Opponent's Crew",
+      "waitingForInfo": "Waiting...",
+      "members": "{count} members",
+      "startBattle": "Start Battle",
+      "waitingForHost": "Waiting for host to start the battle...",
+      "peerUnavailable": "Could not find the opponent. Please check the invite link.",
+      "serverError": "Could not connect to the multiplayer server. Please check your internet connection and try again.",
+      "reconnecting": "Connection lost, attempting to reconnect...",
+      "connectionFailed": "Could not re-establish connection. Please ask the host for a new invite link."
+    }
+  },
+  "postBattle": {
+    "title": "Post-Battle Sequence",
+    "paymentTitle": "Payment & Finds",
+    "injuriesTitle": "Injuries",
+    "experienceTitle": "Experience",
+    "eventsTitle": "Events",
+    "paymentDesc": "Resolving payment for the mission and any battlefield finds. Outcome: {outcome}",
+    "injuriesDesc": "Checking crew members for injuries sustained during the battle.",
+    "experienceDesc": "Awarding experience points and checking for available upgrades.",
+    "eventsDesc": "Checking for any unexpected campaign or character events.",
+    "next": "Next",
+    "finish": "Finish & Return to Dashboard"
+  },
+  "quests": {
+    "activeQuestTitle": "Active Quest",
+    "startQuest": "Start Quest Mission",
+    "rumorPanelTitle": "Rumors & Whispers",
+    "rumorCount": "You have gathered {count} rumors.",
+    "resolveRumorsButton": "Piece them together",
+    "noRumors": "No active rumors. Try exploring or finding patrons.",
+    "star_eater": {
+      "title": "The Star-Eater's Wake",
+      "description": "Whispers from across the sector speak of a colossal, world-devouring entity. The fragments of information you've gathered point to a derelict research station where the first contact was made. Investigating it could be the key to understanding, and perhaps stopping, the threat."
+    }
+  },
+  "ships": {
+    "worn_freighter": "Worn Freighter",
+    "retired_troop_transport": "Retired Troop Transport",
+    "strange_alien_vessel": "Strange Alien Vessel",
+    "upgraded_shuttle": "Upgraded Shuttle",
+    "retired_scout_ship": "Retired Scout Ship",
+    "repurposed_science_vessel": "Repurposed Science Vessel",
+    "battered_mining_ship": "Battered Mining Ship",
+    "unreliable_merchant_cruiser": "Unreliable Merchant Cruiser",
+    "former_diplomatic_vessel": "Former Diplomatic Vessel",
+    "ancient_low_tech_craft": "Ancient Low-tech Craft",
+    "built_from_salvaged_wrecks": "Built from Salvaged Wrecks",
+    "worn_colony_ship": "Worn Colony Ship",
+    "retired_military_patrol_ship": "Retired Military Patrol Ship"
+  },
+  "ship_traits": {
+    "emergency_drives": "Emergency Drives",
+    "fuel_efficient": "Fuel-efficient",
+    "fuel_hog": "Fuel Hog",
+    "standard_issue": "Standard Issue",
+    "dodgy_drive": "Dodgy Drive",
+    "armored": "Armored"
+  },
+  "gun_mods": {
+    "assault_blade": "Assault Blade",
+    "beam_light": "Beam Light",
+    "bipod": "Bipod",
+    "hot_shot_pack": "Hot-shot Pack",
+    "cyber_configurable_nano_sludge": "Cyber-configurable Nano-sludge",
+    "stabilizer": "Stabilizer",
+    "shock_attachment": "Shock Attachment"
+  },
+  "tooltips": {
+    "stats": {
+        "reactions": "Reactions: Determines turn order and initiative rolls. Higher is better.",
+        "speed": "Speed: How many spaces a character can move with a standard Move action.",
+        "combat": "Combat: A bonus added to all shooting and brawling rolls.",
+        "toughness": "Toughness: The target number to beat on a damage roll to avoid a lethal hit.",
+        "savvy": "Savvy: A general measure of intelligence and technical skill.",
+        "luck": "Luck: Can be spent to negate a hit. A valuable life-saving resource."
+    },
+    "traits": {
+        "melee": "Melee: Provides a +2 bonus in brawling combat.",
+        "pistol": "Pistol: Can be used in brawling with a +1 bonus.",
+        "critical": "Critical: Scores an additional hit on a roll of 6.",
+        "elegant": "Elegant: Allows rerolling a failed brawling roll if this weapon was used.",
+        "clumsy": "Clumsy: Suffers a penalty in brawling against faster opponents.",
+        "focused": "Focused: All shots from a single action must target the same character.",
+        "terrifying": "Terrifying: On a hit, forces the target to become Panicked.",
+        "area": "Area: After resolving the initial attack, may hit other figures near the target.",
+        "single_use": "Single-Use: This weapon is discarded after one use.",
+        "heavy": "Heavy: Firing this weapon after moving incurs a -1 penalty.",
+        "snap_shot": "Snap Shot: Grants a +1 bonus to shooting rolls at targets within 6 spaces.",
+        "piercing": "Piercing: Ignores Armor saving throws.",
+        "impact": "Impact: Applies an extra Stun marker on a non-lethal hit."
+    },
+    "devices": {
+      "battle_dress": "A full suit of powered armor. Grants +1 Reactions (max 4) and a 5+ save.",
+      "camo_cloak": "Grants cover if within 2 spaces of terrain and more than 4 spaces from the shooter.",
+      "combat_armor": "Standard issue armor, providing a 5+ save against lethal hits.",
+      "deflector_field": "Once per battle, can completely negate one ranged hit.",
+      "flak_screen": "Reduces damage from Area weapons by 1.",
+      "flex_armor": "Grants +1 Toughness if the wearer has not moved this turn.",
+      "frag_vest": "A basic armored vest. Provides a 6+ save, improved to 5+ against Area weapons.",
+      "screen_generator": "A personal energy screen. Provides a 5+ save against non-Area ranged attacks.",
+      "stealth_gear": "Imposes a -1 penalty on enemies shooting at the wearer from more than 9 spaces away."
+    },
+    "gun_mods": {
+      "assault_blade": "Gains Melee trait, +1 Damage, and wins brawls on a draw. (Non-Pistol only)",
+      "beam_light": "In reduced visibility, increase visibility by +3 spaces.",
+      "bipod": "+1 to Hit at ranges > 8 spaces when Aiming or firing from Cover. (Non-Pistol only)",
+      "hot_shot_pack": "+1 Damage for specific laser/blast weapons. A natural 6 on the shooting roll renders the weapon inoperable for the battle.",
+      "cyber_configurable_nano_sludge": "Permanent +1 Hit bonus.",
+      "stabilizer": "Ignores the Heavy trait penalty.",
+      "shock_attachment": "Gains Impact trait against targets within 8 spaces."
+    },
+    "statuses": {
+        "stunned": "Stunned: Can only perform one action per turn. Recovers 1 stun token at the end of their turn.",
+        "dazed": "Dazed: Cannot perform any actions. Recovers at the end of the round.",
+        "panicked": "Panicked: Must use their turn to flee from the source of the effect.",
+        "engaged": "Engaged: Adjacent to an enemy. Can only perform Brawl actions against adjacent enemies."
+    },
+    "actions": {
+        "move": "Move (1 Action): Move up to the character's Speed in spaces. Cannot take an Aimed Shot after moving.",
+        "dash": "Dash (1 Action): Move up to Speed + 2 spaces. Prevents any combat actions this turn.",
+        "snapShot": "Snap Shot (1 Action): A standard ranged attack. Can be performed after moving.",
+        "aimedShot": "Aimed Shot (2 Actions): A more accurate ranged attack that rerolls a 1. Cannot be performed after moving.",
+        "brawl": "Brawl (1 Action): A close-quarters combat attack against an adjacent enemy.",
+        "interact": "Interact (1 Action): Use this action to complete mission objectives like accessing consoles or picking up items. Prevents other combat actions this turn.",
+        "finalizeTasksFirst": "You must finalize your crew's tasks for the turn before taking on a mission or advancing."
+    },
+    "ship_traits": {
+      "emergency_drives": "If you perform an emergency take-off while damaged, reduce Hull damage by 3.",
+      "fuel_efficient": "Fuel cost for traveling to a new world is reduced by 1 credit.",
+      "fuel_hog": "Fuel cost for traveling to a new world is increased by 1 credit.",
+      "standard_issue": "The cost of all Starship Components is reduced by 1 credit.",
+      "dodgy_drive": "When the ship takes Hull damage, roll 2D6. If the roll is <= damage sustained, take 2 additional damage.",
+      "armored": "When the ship takes damage, lose 1 less Hull Point than indicated."
+    }
+  },
+  "log": {
+    "error": {
+      "invalidAction": "Invalid Action: {reason}"
+    },
+    "campaign": {
+      "storyPointGained": "+{amount} Story Point gained for surviving another 3 turns.",
+      "upkeepPaid": "Paid {cost} credits for crew upkeep.",
+      "upkeepFailed": "Could not pay {cost} credits for upkeep. Crew is running on fumes.",
+      "shipSeized": "Your ship has been seized by creditors!",
+      "rivalTracksCrew": "{rivalName} is closing in on the crew!",
+      "mission": {
+        "expired": "Mission '{mission}' time limit has expired. Mission failed."
+      },
+      "quest": {
+        "started": "The rumors have coalesced into a Quest: {quest}!",
+        "failedToStart": "The rumors led to nothing... for now."
+      },
+      "task": {
+        "train": "{name} spent time training, gaining 1 XP.",
+        "trade": "{name} traded on the market and made a profit of {profit} credits.",
+        "exploreSuccess": "{name} explored the area and found a new rumor.",
+        "exploreFail": "{name} explored the area but found nothing of interest.",
+        "recruitSuccess": "A new recruit, {name}, has joined the crew!",
+        "recruitFail": "The recruitment effort was unsuccessful.",
+        "findPatronSuccess": "The search for work was successful. {count} job offer(s) found.",
+        "findPatronFail": "No new patrons or jobs could be found.",
+        "trackRivalSuccess": "Successfully tracked down {rivalName}! They can now be confronted.",
+        "trackRivalFail": "The trail went cold. The rival could not be found.",
+        "repair": "{name} tinkers with the gear but lacks the parts for a full repair."
+      }
+    },
+    "trait": {
+      "heavyPenalty": "{name} gets -1 to their roll from the Heavy trait.",
+      "snapShotBonus": "Snap Shot trait grants +1 to the roll.",
+      "stealthPenalty": "{name}'s Stealth Gear gives a -1 penalty to the roll.",
+      "criticalHit": "Critical Hit! Resolving an additional hit.",
+      "deflectorFieldNegate": "{name}'s Deflector Field flares, negating the hit entirely!",
+      "stunEffect": "The {weapon} has the Stun trait. Target is automatically Stunned.",
+      "impactStun": "The weapon has Impact! An additional Stun marker is applied.",
+      "terrifyingEffect": "The {weapon} is terrifying! {name} is Panicked and must flee {distance} spaces!",
+      "flakScreenReduction": "{name}'s Flak Screen reduces Area damage by 1.",
+      "flexArmorToughness": "{name}'s Flex-Armor grants +1 Toughness for holding still! (Effective Toughness: {toughness})",
+      "savePierced": "The weapon's Piercing trait negates the {device}!",
+      "fragVestSave": "Frag Vest provides an improved save of 5+ against Area effect.",
+      "areaEffect": "{weapon}'s Area trait kicks in!",
+      "singleUseConsumed": "{weapon} was single-use and has been consumed.",
+      "clumsyPenalty": "{name} suffers -1 from the Clumsy trait.",
+      "elegantReroll": "{name}'s Elegant trait allows a reroll! ({oldRoll} -> {newRoll})",
+      "stillBonus": "{name} gains +1 from Still stance.",
+      "rageOutBonus": "{name} gains +1 from Rage Out!"
+    },
+    "enemyPhase": {
+      "panickedFlee": "{name} is Panicked and must flee!",
+      "flees": "{name} flees.",
+      "fleeTrapped": "{name} is trapped and cannot flee!",
+      "movesCloser": "{name} moves closer.",
+      "moveBlocked": "{name} is blocked and cannot move.",
+      "repositions": "{name} repositions for a better shot.",
+      "holdsPosition": "{name} holds position."
+    },
+    "playerPhase": {
+      "fleeAndRecover": "{name} flees in terror and recovers their senses.",
+      "moves": "{name} moves.",
+      "dashes": "{name} dashes.",
+      "followsUp": "{name} follows up.",
+      "usesConsumable": "{name} uses {consumable}.",
+      "consumableCostAction": "(This costs a Combat Action)",
+      "consumableCostFree": "(This is a Free Action)",
+      "boosterPillsEffect": "They are no longer Stunned and feel a burst of speed!",
+      "combatSerumEffect": "Their senses sharpen and reflexes quicken!",
+      "kiraninCrystalsDazed": "{target} is Dazed by the hypnotic lights!",
+      "kiraninCrystalsNoEffect": "The crystals flare, but no one is caught in the effect.",
+      "rageOutEffect": "They fly into a rage, becoming faster and fiercer in a brawl!",
+      "stillEffect": "They take a steady stance, improving their aim but preventing movement."
+    },
+    "action": {
+      "shoots": "{attacker} shoots at {defender} with a {weapon}.",
+      "shootsAimed": "{attacker} shoots at {defender} with a {weapon} (Aimed).",
+      "brawls": "{attacker} brawls with {defender}!",
+      "brawlerWeapon": "  {name} uses {weapon}.",
+      "brawlerUnarmed": "  {name} is unarmed."
+    },
+    "info": {
+      "campaignStarted": "Campaign Started.",
+      "battleBegins": "Battle Begins!",
+      "reactionRolls": "Reaction Rolls:",
+      "reactionSuccess": "{name} passed the Reaction check ({roll} vs {reactions})!",
+      "reactionFail": "{name} failed the Reaction check ({roll} vs {reactions}).",
+      "playerTurnEnd": "--- {role}'s Turn. ---",
+      "noQuickActions": "No one was fast enough for Quick Actions.",
+      "noSlowActions": "No one remains for Slow Actions.",
+      "initiativeReroll": "The crew spends a Story Point to seize initiative! Rerolling...",
+      "phaseQuick": "--- Quick Action Phase ---",
+      "phaseEnemy": "--- Enemy Phase ---",
+      "phaseSlow": "--- Slow Action Phase ---",
+      "endOfRound": "--- End of Round {round} ---",
+      "prepareForRound": "Prepare for Round {round} Initiative.",
+      "battleReport": "--- Battle Report (Turn {turn}) ---",
+      "endReport": "--- End of Report ---",
+      "victory": "Your crew is victorious!",
+      "defeat": "Your crew was defeated...",
+      "resolvingShot": "\nResolving shot {shotNum} at {target}:",
+      "focusedPreventsSwitch": "\nTarget eliminated. Focused trait prevents switching targets, volley ends.",
+      "targetDownSwitchFire": "\nTarget down! {attacker} switches fire to {target}!",
+      "targetEliminatedNoTargets": "\nTarget eliminated. No other targets in range.",
+      "outOfRange": "\nTarget is out of range.",
+      "targetNumber": "\n(Target: {targetNum}+ | {reason})",
+      "targetReasonShortOpen": "Short Range, In Open",
+      "targetReasonLongOpenOrShortCover": "Long/Open or Short/Cover",
+      "targetReasonLongCover": "Long Range, In Cover",
+      "rollInfo": "\n  Roll: {roll}{reroll}. Combat: +{combat}. Modifiers: {bonus}. Total: {total}.",
+      "hit": "\n  Hit!",
+      "resolvingSubHit": "\n- Resolving hit {hitNum} -",
+      "miss": "\n  Miss.",
+      "areaNoTargets": "\nNo other targets in the area.",
+      "resolvingBonusShot": "\nResolving bonus shot at {target}.",
+      "bonusShotOOR": "\n  {target} is out of range of the bonus shot.",
+      "bonusShotHit": "\n  The bonus shot hits!",
+      "bonusShotMiss": "\n  The bonus shot misses.",
+      "stunCollapse": "\n  Accumulating 3 or more Stun markers, {name} is taken out of action!",
+      "damageRoll": "\n  Damage roll: {roll} (d6) + {damage} (wep) = {total}. Target Toughness: {toughness}.",
+      "outcomeStunned": "\n  Result: STUNNED.",
+      "pushedBack": "\n  {name} is pushed back.",
+      "notPushedBack": "\n  {name} is blocked and cannot be pushed back.",
+      "lethalHit": "\n  A lethal hit!",
+      "saveCheck": "\n  {name} rolls {roll} against a target of {target}+ for their {device}...",
+      "saveSuccess": " a successful save!",
+      "saveFail": " a failed save!",
+      "saveDowngradesHit": "\n  The save downgrades the lethal hit to a non-lethal one!",
+      "saveReducesStun": "\n  The save prevents a Stun marker from being applied!",
+      "noSave": "\n  No available save.",
+      "stimPackSave": "\n  But a stim-pack kicks in, saving {name}!",
+      "outcomeCasualty": "\n  Result: CASUALTY!",
+      "brawlTrapped": "\n--- Trapped! A new round of brawling begins! ---",
+      "brawlerStunBonus": "\n{target} is stunned! {attacker} gets +{bonus} bonus. Stun markers removed.",
+      "brawlRoll": "\n  {name} rolls {roll}{reroll} + {combat} (Combat) + {bonus} (Bonus) = {total}.",
+      "brawlWinner": "\n{name} wins the exchange.",
+      "brawlTie": "\nIt's a tie! Both take a hit.",
+      "brawlFumble": "\nFumble! {name} rolled a 1 and takes a hit!",
+      "brawlCrit": "\nCrit! {name} rolled a 6 and lands an extra hit!",
+      "brawlTakesHits": "\n{name} takes {hits} hit(s).",
+      "brawlTrappedCannotPush": "\n  {name} is trapped!",
+      "brawlFollowUp": "\n{winner} has taken out {loser} and may make a follow-up move.",
+      "brawlTooManyOpponents": "\nMore than two opponents in the brawl! One is pushed back.",
+      "brawlPushedOpponent": "\n{name} is pushed back 1\" to make room.",
+      "brawlCannotPushOpponent": "\nUnable to push {name}, they will not participate in this brawl.",
+      "brawlOutnumbered": "\n{name}'s side outnumbers the attacker and gets +1 to the Brawl roll.",
+      "brawlSecondOpponent": "\nThe lone brawler won and must now immediately fight {name}!",
+      "luckCheck": "\n  {name} tests their luck (has {currentLuck})... Roll: {roll}",
+      "luckSuccess": "\n  Success (4+)! The hit is negated. One luck point spent.",
+      "luckFail": "\n  Fail (1-3). The hit is taken.",
+      "luckDodge": "\n  {name} dodges into cover, moving {distance} spaces!",
+      "luckDodgeEscaped": "\n{name} dodged out of sight! The volley ends."
+    },
+    "mission": {
+      "completed": "Mission Completed: {mission}. Outcome: {outcome}",
+      "wipe": {
+        "success": "All enemies eliminated! Mission successful.",
+        "failure": "All crew members are down! Mission failed."
+      },
+      "access": {
+        "attempt": "{name} attempts to access the console.",
+        "roll": "Roll: {roll} + {bonus} (Savvy) = {total}. Need 6+.",
+        "success": "Access granted! Mission successful.",
+        "failure": "Access denied.",
+        "hardened": "The system has become hardened against intrusion!",
+        "lockout": "System lockout! Mission failed."
+      },
+      "acquire": {
+        "pickup": "{name} picks up the item!",
+        "dropped": "The item carrier, {name}, is down! The item has been dropped.",
+        "destroyed": "The item was destroyed on impact! Mission failed.",
+        "escaped": "{name} escapes with the item! Mission successful."
+      },
+      "deliver": {
+        "placed": "{name} places the package at the objective. Mission successful!",
+        "dropped": "The package carrier, {name}, is down! The package has been dropped.",
+        "destroyed": "The package was destroyed on impact! Mission failed."
+      },
+      "eliminate": {
+        "success": "The target has been eliminated! Mission successful.",
+        "targetPinned": "Target is pinned! Eliminate them this round or they will escape!",
+        "escaped": "The target escaped! Mission failed."
+      },
+      "move_through": {
+        "escaped": "{count} crew member(s) have escaped the field."
+      },
+      "patrol": {
+        "scanned": "{name} scans the area. ({current}/{total} points visited).",
+        "success": "All patrol points have been visited! Mission successful."
+      },
+      "protect": {
+        "success": "The VIP was held in the safe zone for a full round. Mission successful!",
+        "failure": "The VIP has been eliminated! Mission failed."
+      },
+      "secure": {
+        "progress": "The area is secure. {current}/{total} consecutive rounds complete.",
+        "reset": "The area is no longer secure. Progress reset."
+      },
+      "search": {
+        "attemptPosition": "{name} searches their current location...",
+        "success": "Item found! Mission successful.",
+        "failurePosition": "Nothing found at this location.",
+        "all_searched": "The entire area has been searched, but the item was not found. Mission failed."
+      }
+    }
+  },
+  "missions": {
+    "tooltips": {
+      "itemCarrier": "This character is carrying the mission objective."
+    },
+    "titles": {
+      "Access": "Access",
+      "Acquire": "Acquire",
+      "Defend": "Defend",
+      "Deliver": "Deliver",
+      "Eliminate": "Eliminate",
+      "FightOff": "Fight Off",
+      "MoveThrough": "Move Through",
+      "Patrol": "Patrol",
+      "Protect": "Protect",
+      "Secure": "Secure",
+      "Search": "Search"
+    },
+    "descriptions": {
+      "Access": "Get to the computer console at the center of the battlefield and access it with a successful Savvy check.",
+      "Acquire": "An item is at the center of the table. Pick it up and carry it off any table edge to win.",
+      "Defend": "The enemy is coming for you. Hold your ground and eliminate all hostiles.",
+      "Deliver": "A crew member is carrying a package. Deliver it to the exact center of the table.",
+      "Eliminate": "There is a priority target among the enemy forces. Eliminate them to complete the mission.",
+      "FightOff": "A straightforward job. Drive off all enemy forces to claim victory.",
+      "MoveThrough": "Your crew must cross the battlefield. Get at least 2 members off the opposite table edge.",
+      "Patrol": "Scan three major terrain features on the field to ensure the area is clear.",
+      "Protect": "Escort a VIP to the center of the table and hold the position for a full round.",
+      "Secure": "Establish control by ending 2 consecutive rounds with crew near the table center and no enemies nearby.",
+      "Search": "Search the designated area to find a hidden item. Move a character into the zone and use the Search action. Each search is a Savvy check."
+    },
+    "results": {
+        "Access": {
+            "success": "You accessed the system and retrieved the data.",
+            "failure": "The system locked you out, or your crew was neutralized."
+        },
+        "Acquire": {
+            "success": "You successfully acquired the item and escaped.",
+            "failure": "The item was destroyed or your crew failed to retrieve it."
+        },
+        "Defend": {
+            "success": "You successfully defended your position from the enemy assault.",
+            "failure": "The enemy overran your position."
+        },
+        "Deliver": {
+            "success": "The package was delivered safely.",
+            "failure": "The package was destroyed or the delivery failed."
+        },
+        "Eliminate": {
+            "success": "The priority target was successfully eliminated.",
+            "failure": "The target escaped, or your crew was defeated."
+        },
+        "FightOff": {
+            "success": "You fought off the enemy forces.",
+            "failure": "The enemy forces proved too strong."
+        },
+        "MoveThrough": {
+            "success": "Your crew successfully moved through the area.",
+            "failure": "Your crew was unable to cross the battlefield."
+        },
+        "Patrol": {
+            "success": "The patrol was completed without incident.",
+            "failure": "Your crew failed to complete the patrol route."
+        },
+        "Protect": {
+            "success": "The VIP was protected and the objective is complete.",
+            "failure": "The VIP has been eliminated."
+        },
+        "Secure": {
+            "success": "You have successfully secured the area.",
+            "failure": "You were unable to hold the area against enemy forces."
+        },
+        "Search": {
+            "success": "You found the hidden item.",
+            "failure": "The item was not found, or your crew was neutralized."
+        }
+    },
+    "progress": {
+        "patrol": "Patrol Points Visited: {visited}/{total}",
+        "secure": "Security Progress: {current}/{total} rounds",
+        "move_through": "Crew Members Escaped: {current}/{total}"
+    }
+  },
+  "classes": {
+    "baseline_human": "Baseline Human",
+    "engineer": "Engineer",
+    "heavy": "Heavy",
+    "scoundrel": "Scoundrel",
+    "psionic": "Psionic"
+  },
+  "backgrounds": {
+    "peaceful_high_tech": "Peaceful High-tech",
+    "dystopian_city": "Dystopian City",
+    "low_tech_colony": "Low-tech Colony",
+    "mining_colony": "Mining Colony",
+    "military_brat": "Military Brat",
+    "space_station": "Space Station",
+    "military_outpost": "Military Outpost",
+    "drifter": "Drifter",
+    "lower_megacity": "Lower Megacity",
+    "wealthy_merchant": "Wealthy Merchant",
+    "frontier_gang": "Frontier Gang",
+    "religious_cult": "Religious Cult",
+    "war_torn": "War-torn",
+    "tech_guild": "Tech Guild",
+    "alien_colony": "Alien Colony",
+    "space_mission": "Space Mission",
+    "research_outpost": "Research Outpost",
+    "primitive_world": "Primitive World",
+    "orphan_program": "Orphan Program",
+    "isolationist": "Isolationist",
+    "comfortable_megacity": "Comfortable Megacity",
+    "industrial_world": "Industrial World",
+    "bureaucrat": "Bureaucrat",
+    "wasteland_nomads": "Wasteland Nomads",
+    "alien_culture": "Alien Culture",
+    "recruited": "Recruited"
+  },
+  "weapons": {
+    "auto_rifle": "Auto-Rifle",
+    "beam_pistol": "Beam Pistol",
+    "blade": "Blade",
+    "blast_pistol": "Blast Pistol",
+    "blast_rifle": "Blast Rifle",
+    "boarding_saber": "Boarding Saber",
+    "brutal_melee_weapon": "Brutal Melee Weapon",
+    "cling_fire_pistol": "Cling-fire Pistol",
+    "colony_rifle": "Colony Rifle",
+    "dazzle_grenade": "Dazzle Grenade",
+    "dueling_pistol": "Dueling Pistol",
+    "flak_gun": "Flak Gun",
+    "frakk_grenade": "Frakk Grenade",
+    "fury_rifle": "Fury Rifle",
+    "glare_sword": "Glare Sword",
+    "hand_cannon": "Hand Cannon",
+    "hand_flamer": "Hand Flamer",
+    "hand_laser": "Hand Laser",
+    "hold_out_pistol": "Hold-out Pistol",
+    "hunting_rifle": "Hunting Rifle",
+    "hyper_blaster": "Hyper Blaster",
+    "infantry_laser": "Infantry Laser",
+    "machine_pistol": "Machine Pistol",
+    "marksman_rifle": "Marksman Rifle",
+    "military_rifle": "Military Rifle",
+    "needle_rifle": "Needle Rifle",
+    "plasma_rifle": "Plasma Rifle",
+    "power_claw": "Power Claw",
+    "rattle_gun": "Rattle Gun",
+    "ripper_sword": "Ripper Sword",
+    "scrap_pistol": "Scrap Pistol",
+    "shatter_axe": "Shatter Axe",
+    "shell_gun": "Shell Gun",
+    "shotgun": "Shotgun",
+    "supression_maul": "Supression Maul"
+  },
+  "consumables": {
+    "booster_pills": "Booster Pills",
+    "combat_serum": "Combat Serum",
+    "kiranin_crystals": "Kiranin Crystals",
+    "rage_out": "Rage Out",
+    "still": "Still",
+    "stim-pack": "Stim-pack",
+    "med-patch": "Med-patch",
+    "communicator": "Communicator",
+    "grapple_gun": "Grapple Gun",
+    "data-spike": "Data-spike",
+    "rations": "Rations",
+    "toolkit": "Toolkit",
+    "binoculars": "Binoculars"
+  },
+  "protective_devices": {
+    "battle_dress": "Battle Dress",
+    "camo_cloak": "Camo Cloak",
+    "combat_armor": "Combat Armor",
+    "deflector_field": "Deflector Field",
+    "flak_screen": "Flak Screen",
+    "flex_armor": "Flex-Armor",
+    "frag_vest": "Frag Vest",
+    "screen_generator": "Screen Generator",
+    "stealth_gear": "Stealth Gear"
+  },
+  "enemies": {
+    "ktharr_raider": "K'tharr Raider",
+    "unity_guard": "Unity Guard",
+    "cyber_mastiff": "Cyber-Mastiff",
+    "rogue_sniper": "Rogue Sniper",
+    "berserker_x17": "Berserker X-17"
+  },
+  "patrons": {
+    "corporation": "Корпорация",
+    "local_government": "Местное правительство",
+    "sector_government": "Секторальное правительство",
+    "wealthy_individual": "Богатая личность",
+    "private_organization": "Частная организация",
+    "secretive_group": "Тайная группа"
+  },
+  "timeframes": {
+    "this_turn": "Этот ход",
+    "next_turn": "Этот или следующий ход",
+    "two_turns": "В течение 3 ходов",
+    "any_time": "В любое время"
+  },
+  "benefits": {
+    "fringe_benefit": {
+      "name": "Дополнительная выгода",
+      "effect": "Бросьте по таблице добычи."
+    },
+    "connections": {
+      "name": "Связи",
+      "effect": "Получите новый слух."
+    },
+    "company_store": {
+      "name": "Фирменный магазин",
+      "effect": "Бросьте по таблице торговли."
+    },
+    "health_insurance": {
+      "name": "Медицинская страховка",
+      "effect": "Спишите 2 хода восстановления от травм."
+    },
+    "security_team": {
+      "name": "Команда безопасности",
+      "effect": "Уменьшите число врагов на 1."
+    },
+    "persistent": {
+      "name": "Постоянный",
+      "effect": "Патрон останется доступен, если вы отправитесь в путешествие."
+    },
+    "negotiable": {
+      "name": "Договорной",
+      "effect": "Можно перебросить Оплату за риск и выбрать лучший результат."
+    }
+  },
+  "hazards": {
+    "dangerous_job": {
+      "name": "Опасная работа",
+      "effect": "Увеличьте число врагов на 1."
+    },
+    "hot_job": {
+      "name": "Горячая работа",
+      "effect": "После миссии вы получите врага при броске 1-2 (вместо 1)."
+    },
+    "vip": {
+      "name": "VIP-противник",
+      "effect": "Случайный враг получит +1 к Стойкости и Бою +2."
+    },
+    "veteran_opposition": {
+      "name": "Опытные противники",
+      "effect": "Враги получают -1 к диапазону паники."
+    },
+    "low_priority": {
+      "name": "Низкий приоритет",
+      "effect": "Уменьшите число врагов на 1."
+    },
+    "private_transport": {
+      "name": "Частный транспорт",
+      "effect": "Соперники не смогут выследить вас в этом ходу."
+    }
+  },
+  "conditions": {
+    "vengeful": {
+      "name": "Мстительный",
+      "effect": "В случае провала миссии патрон станет вашим Соперником."
+    },
+    "demanding": {
+      "name": "Требовательный",
+      "effect": "Оплата за риск выплачивается только в случае успеха."
+    },
+    "small_squad": {
+      "name": "Малый отряд",
+      "effect": "Вы не можете выставить более 4 членов отряда."
+    },
+    "full_squad": {
+      "name": "Полный отряд",
+      "effect": "У вас должно быть 6 доступных членов отряда."
+    },
+    "clean": {
+      "name": "Чистая репутация",
+      "effect": "У вас никогда не должно было быть Соперников из правоохранительных органов."
+    },
+    "busy": {
+      "name": "Занятой",
+      "effect": "В случае успеха патрон предложит новую работу в следующем ходу."
+    },
+    "one_time_contract": {
+      "name": "Разовый контракт",
+      "effect": "Этого патрона нельзя сохранить как контакт."
+    },
+    "reputation_required": {
+      "name": "Требуется репутация",
+      "effect": "Вы должны были завершить предыдущую работу патрона на этой планете."
+    }
+  }
+}
